@@ -1,2 +1,2 @@
 # js-rapo
-java script serirs 
+java script series 
